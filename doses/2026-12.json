@@ -5,8 +5,8 @@
  "month": "2026-12",
  "doses": [
   {
-   "id": "06c0e473-4e42-481d-ab9e-43fd98e42adc",
-   "takenAt": 1798496743140,
+   "id": "212d0698-efeb-4a3d-93ee-3fc30f4565ce",
+   "takenAt": 1798425993600,
    "note": "",
    "med": {
     "name": "Dextroamphetamine",
@@ -24,13 +24,13 @@
     }
    },
    "alerted": {
-    "peak": false,
-    "down": false,
-    "off": false
+    "peak": true,
+    "down": true,
+    "off": true
    },
-   "lastPhase": "up",
+   "lastPhase": "off",
    "dismissed": false,
-   "updatedAt": 1798496743140
+   "updatedAt": 1798496800132
   }
  ],
  "tombs": [
@@ -108,6 +108,11 @@
    "id": "d:bd9a0441-c6b8-424c-8700-f18dbc3ed947",
    "at": 1798496330681,
    "takenAt": 1798496323916
+  },
+  {
+   "id": "d:06c0e473-4e42-481d-ab9e-43fd98e42adc",
+   "at": 1798496760154,
+   "takenAt": 1798496743140
   }
  ]
 }
