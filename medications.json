@@ -2,7 +2,27 @@
  "app": "Kurve",
  "version": "3.2",
  "durUnit": "std",
- "meds": [],
+ "meds": [
+  {
+   "id": "d360026a-4d84-43d8-b05f-b1ed1414989b",
+   "order": 0,
+   "name": "Dextroamphetamine",
+   "dose": "",
+   "note": "",
+   "release": "ir",
+   "shape": "tablet",
+   "color": "#ff9f43",
+   "color2": "#4a6fe3",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 90,
+    "peak": 240,
+    "fade": 150
+   },
+   "updatedAt": 1798496323916
+  }
+ ],
  "tombs": [
   {
    "id": "m:my7iqnnl4ebodu",
