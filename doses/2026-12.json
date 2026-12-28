@@ -347,11 +347,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
    "dismissed": false,
-   "lastPhase": "down",
-   "updatedAt": 1798488796064
+   "lastPhase": "off",
+   "updatedAt": 1798494795841
   },
   {
    "id": "my7ko7fj1onna9",
@@ -388,11 +388,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
    "dismissed": false,
-   "lastPhase": "down",
-   "updatedAt": 1798488869507
+   "lastPhase": "off",
+   "updatedAt": 1798494795841
   },
   {
    "id": "my7kpn2vwlrgld",
@@ -429,11 +429,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
    "dismissed": false,
-   "lastPhase": "down",
-   "updatedAt": 1798489389046
+   "lastPhase": "off",
+   "updatedAt": 1798494795841
   },
   {
    "id": "ae9fdff0-1e1a-4068-a14a-01dff3cdb009",
