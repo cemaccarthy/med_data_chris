@@ -7,7 +7,7 @@
    "id": "d360026a-4d84-43d8-b05f-b1ed1414989b",
    "order": 0,
    "name": "Dextroamphetamine",
-   "dose": "",
+   "dose": "35 mg",
    "note": "",
    "release": "ir",
    "shape": "tablet",
@@ -20,7 +20,7 @@
     "peak": 240,
     "fade": 150
    },
-   "updatedAt": 1798496771853
+   "updatedAt": 1798497214888
   }
  ],
  "tombs": [
