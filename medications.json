@@ -1,5 +1,21 @@
 {
   "app": "dec_med_tracker",
   "version": 1,
-  "medications": []
+  "medications": [
+    {
+      "id": "my7hmft6y0sqvy",
+      "name": "Dextroamphetamine Instant-Release",
+      "up": 3600000,
+      "peak": 18000000,
+      "fade": 7200000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "scored",
+        "c1": "#FEB43F",
+        "c2": "#D7263D"
+      },
+      "updated": 1798475073162
+    }
+  ]
 }
