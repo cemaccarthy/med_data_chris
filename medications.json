@@ -3,6 +3,21 @@
   "version": 1,
   "medications": [
     {
+      "id": "my7ijifqg4uijp",
+      "name": "Clonazepam",
+      "up": 11232000,
+      "peak": 63072000,
+      "fade": 25920000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "scored",
+        "c1": "#FFA57D",
+        "c2": "#D7263D"
+      },
+      "updated": 1798476616214
+    },
+    {
       "id": "my7hoob76qrlot",
       "name": "Dextroamphetamine",
       "up": 5400000,
