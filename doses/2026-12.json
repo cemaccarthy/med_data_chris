@@ -1,183 +1,439 @@
 {
-  "app": "dec_med_tracker",
-  "version": 1,
-  "month": "2026-12",
-  "doses": [
-    {
-      "id": "my7hmft566td3x",
-      "name": "Dextroamphetamine Instant-Release",
-      "takenAt": 1798471440000,
-      "deleted": true,
-      "updated": 1798475181154
-    },
-    {
-      "id": "my7hoob7eah0q1",
-      "name": "Dextroamphetamine",
-      "dose": "",
-      "takenAt": 1798471440000,
-      "up": 5400000,
-      "peak": 16200000,
-      "fade": 7200000,
-      "route": "Oral",
-      "release": "IR",
-      "icon": {
-        "shape": "scored",
-        "c1": "#F28C28",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798475177491
-    },
-    {
-      "id": "my7i9ehnd3v12j",
-      "name": "Dextroamphetamine",
-      "takenAt": 1798476144539,
-      "deleted": true,
-      "updated": 1798476150976
-    },
-    {
-      "id": "my7ijifoxgd5s5",
-      "name": "Clonazepam",
-      "dose": "1 mg",
-      "takenAt": 1798476616212,
-      "up": 11232000,
-      "peak": 63072000,
-      "fade": 25920000,
-      "route": "Oral",
-      "release": "IR",
-      "icon": {
-        "shape": "scored",
-        "c1": "#FFA57D",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798476616213
-    },
-    {
-      "id": "my7ion19dk66qh",
-      "name": "Dextroamphetamine",
-      "dose": "35",
-      "takenAt": 1798476855453,
-      "up": 10368000,
-      "peak": 36288000,
-      "fade": 19008000,
-      "route": "Oral",
-      "release": "IR",
-      "icon": {
-        "shape": "scored",
-        "c1": "#F28C28",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798476855453
-    },
-    {
-      "id": "my7ipt2ofbxaz6",
-      "name": "Ibuprofen",
-      "dose": "400",
-      "takenAt": 1798476909936,
-      "up": 8640000,
-      "peak": 43200000,
-      "fade": 8640000,
-      "route": "Oral",
-      "release": "IR",
-      "icon": {
-        "shape": "caplet",
-        "c1": "#1B4F9C",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798476909936
-    },
-    {
-      "id": "my7iqnnknz0osh",
-      "name": "Acetamenophen",
-      "dose": "600",
-      "takenAt": 1798476949568,
-      "up": 8640000,
-      "peak": 51840000,
-      "fade": 8640000,
-      "route": "Oral",
-      "release": "IR",
-      "icon": {
-        "shape": "caplet",
-        "c1": "#FFFFFF",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798476949569
-    },
-    {
-      "id": "my7irq3yj4wxrc",
-      "name": "Ibuprofen",
-      "dose": "400",
-      "takenAt": 1798476999406,
-      "up": 8640000,
-      "peak": 86400000,
-      "fade": 8640000,
-      "route": "Oral",
-      "release": "ER",
-      "icon": {
-        "shape": "caplet",
-        "c1": "#1B4F9C",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798476999406
-    },
-    {
-      "id": "my7kn6ql4c72pd",
-      "name": "Dextroamphetamine",
-      "dose": "15",
-      "takenAt": 1798480146909,
-      "up": 11232000,
-      "peak": 51840000,
-      "fade": 11232000,
-      "route": "Oral",
-      "release": "ER",
-      "icon": {
-        "shape": "capsule",
-        "c1": "#F28C28",
-        "c2": "#FFD100"
-      },
-      "note": "",
-      "updated": 1798480146909
-    },
-    {
-      "id": "my7ko7fj1onna9",
-      "name": "Dextroamphetamine",
-      "dose": "15",
-      "takenAt": 1798480194463,
-      "up": 11232000,
-      "peak": 51840000,
-      "fade": 11232000,
-      "route": "Oral",
-      "release": "",
-      "icon": {
-        "shape": "capsule",
-        "c1": "#F28C28",
-        "c2": "#FFD100"
-      },
-      "note": "",
-      "updated": 1798480194463
-    },
-    {
-      "id": "my7kpn2vwlrgld",
-      "name": "Hydromorphone",
-      "dose": "2",
-      "takenAt": 1798480261399,
-      "up": 2592000,
-      "peak": 19872000,
-      "fade": 3888000,
-      "route": "Intranasal",
-      "release": "IR",
-      "icon": {
-        "shape": "triangle",
-        "c1": "#FFFFFF",
-        "c2": "#D7263D"
-      },
-      "note": "",
-      "updated": 1798480261399
+ "app": "Kurve",
+ "version": "2.1",
+ "month": "2026-12",
+ "doses": [
+  {
+   "id": "my7hmft566td3x",
+   "name": "Dextroamphetamine Instant-Release",
+   "takenAt": 1798471440000,
+   "deleted": true,
+   "updated": 1798475181154,
+   "med": {
+    "name": "Dextroamphetamine Instant-Release",
+    "dose": "",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
     }
-  ]
+   },
+   "note": "",
+   "alerted": {
+    "peak": true,
+    "down": true,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "down",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7hoob7eah0q1",
+   "name": "Dextroamphetamine",
+   "dose": "",
+   "takenAt": 1798471440000,
+   "up": 5400000,
+   "peak": 16200000,
+   "fade": 7200000,
+   "route": "Oral",
+   "release": "IR",
+   "icon": {
+    "shape": "scored",
+    "c1": "#F28C28",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798475177491,
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": true,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "down",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7i9ehnd3v12j",
+   "name": "Dextroamphetamine",
+   "takenAt": 1798476144539,
+   "deleted": true,
+   "updated": 1798476150976,
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "note": "",
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7ijifoxgd5s5",
+   "name": "Clonazepam",
+   "dose": "1 mg",
+   "takenAt": 1798476616212,
+   "up": 11232000,
+   "peak": 63072000,
+   "fade": 25920000,
+   "route": "Oral",
+   "release": "IR",
+   "icon": {
+    "shape": "scored",
+    "c1": "#FFA57D",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798476616213,
+   "med": {
+    "name": "Clonazepam",
+    "dose": "1 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7ion19dk66qh",
+   "name": "Dextroamphetamine",
+   "dose": "35",
+   "takenAt": 1798476855453,
+   "up": 10368000,
+   "peak": 36288000,
+   "fade": 19008000,
+   "route": "Oral",
+   "release": "IR",
+   "icon": {
+    "shape": "scored",
+    "c1": "#F28C28",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798476855453,
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "35",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7ipt2ofbxaz6",
+   "name": "Ibuprofen",
+   "dose": "400",
+   "takenAt": 1798476909936,
+   "up": 8640000,
+   "peak": 43200000,
+   "fade": 8640000,
+   "route": "Oral",
+   "release": "IR",
+   "icon": {
+    "shape": "caplet",
+    "c1": "#1B4F9C",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798476909936,
+   "med": {
+    "name": "Ibuprofen",
+    "dose": "400",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7iqnnknz0osh",
+   "name": "Acetamenophen",
+   "dose": "600",
+   "takenAt": 1798476949568,
+   "up": 8640000,
+   "peak": 51840000,
+   "fade": 8640000,
+   "route": "Oral",
+   "release": "IR",
+   "icon": {
+    "shape": "caplet",
+    "c1": "#FFFFFF",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798476949569,
+   "med": {
+    "name": "Acetamenophen",
+    "dose": "600",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7irq3yj4wxrc",
+   "name": "Ibuprofen",
+   "dose": "400",
+   "takenAt": 1798476999406,
+   "up": 8640000,
+   "peak": 86400000,
+   "fade": 8640000,
+   "route": "Oral",
+   "release": "ER",
+   "icon": {
+    "shape": "caplet",
+    "c1": "#1B4F9C",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798476999406,
+   "med": {
+    "name": "Ibuprofen",
+    "dose": "400",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7kn6ql4c72pd",
+   "name": "Dextroamphetamine",
+   "dose": "15",
+   "takenAt": 1798480146909,
+   "up": 11232000,
+   "peak": 51840000,
+   "fade": 11232000,
+   "route": "Oral",
+   "release": "ER",
+   "icon": {
+    "shape": "capsule",
+    "c1": "#F28C28",
+    "c2": "#FFD100"
+   },
+   "note": "",
+   "updated": 1798480146909,
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "15",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7ko7fj1onna9",
+   "name": "Dextroamphetamine",
+   "dose": "15",
+   "takenAt": 1798480194463,
+   "up": 11232000,
+   "peak": 51840000,
+   "fade": 11232000,
+   "route": "Oral",
+   "release": "",
+   "icon": {
+    "shape": "capsule",
+    "c1": "#F28C28",
+    "c2": "#FFD100"
+   },
+   "note": "",
+   "updated": 1798480194463,
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "15",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  },
+  {
+   "id": "my7kpn2vwlrgld",
+   "name": "Hydromorphone",
+   "dose": "2",
+   "takenAt": 1798480261399,
+   "up": 2592000,
+   "peak": 19872000,
+   "fade": 3888000,
+   "route": "Intranasal",
+   "release": "IR",
+   "icon": {
+    "shape": "triangle",
+    "c1": "#FFFFFF",
+    "c2": "#D7263D"
+   },
+   "note": "",
+   "updated": 1798480261399,
+   "med": {
+    "name": "Hydromorphone",
+    "dose": "2",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#f4f1ea",
+    "color2": "#4a6fe3",
+    "route": "Intranasal",
+    "routeOther": "",
+    "t": {
+     "rise": 20,
+     "peak": 80,
+     "fade": 60
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "dismissed": false,
+   "lastPhase": "peak",
+   "updatedAt": 1798483741851
+  }
+ ],
+ "tombs": []
 }
