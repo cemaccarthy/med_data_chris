@@ -101,11 +101,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
    "dismissed": false,
-   "lastPhase": "down",
-   "updatedAt": 1798485020135
+   "lastPhase": "off",
+   "updatedAt": 1798489971056
   },
   {
    "id": "my7ijifoxgd5s5",
