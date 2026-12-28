@@ -3,6 +3,21 @@
   "version": 1,
   "medications": [
     {
+      "id": "my7iqnnl4ebodu",
+      "name": "Acetamenophen",
+      "up": 8640000,
+      "peak": 51840000,
+      "fade": 8640000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "caplet",
+        "c1": "#FFFFFF",
+        "c2": "#D7263D"
+      },
+      "updated": 1798476949569
+    },
+    {
       "id": "my7ijifqg4uijp",
       "name": "Clonazepam",
       "up": 11232000,
