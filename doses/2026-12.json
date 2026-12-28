@@ -26,11 +26,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
-   "lastPhase": "down",
+   "lastPhase": "off",
    "dismissed": false,
-   "updatedAt": 1798497214888
+   "updatedAt": 1798500536949
   },
   {
    "id": "ef2d289e-33ce-47a4-8ca2-f4ec90974e24",
