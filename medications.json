@@ -48,6 +48,21 @@
       "updated": 1798476855454
     },
     {
+      "id": "my7ko7fk9gc0k7",
+      "name": "Dextroamphetamine",
+      "up": 11232000,
+      "peak": 51840000,
+      "fade": 11232000,
+      "route": "Oral",
+      "release": "",
+      "icon": {
+        "shape": "capsule",
+        "c1": "#F28C28",
+        "c2": "#FFD100"
+      },
+      "updated": 1798480194464
+    },
+    {
       "id": "my7hmft6y0sqvy",
       "name": "Dextroamphetamine Instant-Release",
       "deleted": true,
