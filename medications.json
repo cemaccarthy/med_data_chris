@@ -20,6 +20,25 @@
     "fade": 330
    },
    "updatedAt": 1798485476737
+  },
+  {
+   "id": "8c228b5c-2a48-4d93-b4de-56f3c38ac920",
+   "order": 1,
+   "name": "Dextroamphetamine",
+   "dose": "20 mg",
+   "note": "",
+   "release": "ir",
+   "shape": "tablet",
+   "color": "#ff9f43",
+   "color2": "#ff9f43",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 120,
+    "peak": 500,
+    "fade": 140
+   },
+   "updatedAt": 1798488432649
   }
  ],
  "tombs": [
