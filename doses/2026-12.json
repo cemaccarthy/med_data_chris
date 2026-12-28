@@ -428,12 +428,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798489389046
   },
   {
    "id": "ae9fdff0-1e1a-4068-a14a-01dff3cdb009",
