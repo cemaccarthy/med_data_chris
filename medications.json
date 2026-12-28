@@ -1,6 +1,7 @@
 {
  "app": "Kurve",
- "version": "2.2",
+ "version": "2.3",
+ "durUnit": "std",
  "meds": [
   {
    "id": "6aee3b56-cd97-4edd-8d7d-0bc7a17b3a7f",
@@ -15,9 +16,9 @@
    "route": "Oral",
    "routeOther": "",
    "t": {
-    "rise": 130,
-    "peak": 700,
-    "fade": 330
+    "rise": 187,
+    "peak": 1008,
+    "fade": 475
    },
    "updatedAt": 1798485476737
   },
@@ -34,9 +35,9 @@
    "route": "Oral",
    "routeOther": "",
    "t": {
-    "rise": 120,
-    "peak": 500,
-    "fade": 140
+    "rise": 173,
+    "peak": 720,
+    "fade": 202
    },
    "updatedAt": 1798488432649
   }
