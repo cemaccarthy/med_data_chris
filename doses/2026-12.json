@@ -1,6 +1,7 @@
 {
  "app": "Kurve",
- "version": "2.2",
+ "version": "2.3",
+ "durUnit": "std",
  "month": "2026-12",
  "doses": [
   {
@@ -19,9 +20,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "note": "",
@@ -61,9 +62,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -91,9 +92,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "note": "",
@@ -133,9 +134,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -174,9 +175,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -215,9 +216,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -256,9 +257,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -297,9 +298,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -338,9 +339,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -379,9 +380,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -420,9 +421,9 @@
     "route": "Intranasal",
     "routeOther": "",
     "t": {
-     "rise": 20,
-     "peak": 80,
-     "fade": 60
+     "rise": 29,
+     "peak": 115,
+     "fade": 86
     }
    },
    "alerted": {
@@ -448,9 +449,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 130,
-     "peak": 700,
-     "fade": 330
+     "rise": 187,
+     "peak": 1008,
+     "fade": 475
     }
    },
    "alerted": {
@@ -476,9 +477,9 @@
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 120,
-     "peak": 500,
-     "fade": 140
+     "rise": 173,
+     "peak": 720,
+     "fade": 202
     }
    },
    "alerted": {
