@@ -1,166 +1,93 @@
 {
- "app": "Kurve",
- "version": "2.1",
- "meds": [
-  {
-   "id": "my7ijifqg4uijp",
-   "name": "Clonazepam",
-   "up": 11232000,
-   "peak": 63072000,
-   "fade": 25920000,
-   "route": "Oral",
-   "release": "ir",
-   "icon": {
-    "shape": "scored",
-    "c1": "#FFA57D",
-    "c2": "#D7263D"
-   },
-   "updated": 1798476616214,
-   "dose": "",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 25920000
-   },
-   "order": 0,
-   "updatedAt": 0
-  },
-  {
-   "id": "my7hoob76qrlot",
-   "name": "Dextroamphetamine",
-   "up": 10368000,
-   "peak": 36288000,
-   "fade": 19008000,
-   "route": "Oral",
-   "release": "ir",
-   "icon": {
-    "shape": "scored",
-    "c1": "#F28C28",
-    "c2": "#D7263D"
-   },
-   "updated": 1798476855454,
-   "dose": "",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 19008000
-   },
-   "order": 1,
-   "updatedAt": 0
-  },
-  {
-   "id": "my7ko7fk9gc0k7",
-   "name": "Dextroamphetamine",
-   "up": 11232000,
-   "peak": 51840000,
-   "fade": 11232000,
-   "route": "Oral",
-   "release": "ir",
-   "icon": {
-    "shape": "capsule",
-    "c1": "#F28C28",
-    "c2": "#FFD100"
-   },
-   "updated": 1798480194464,
-   "dose": "",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 11232000
-   },
-   "order": 2,
-   "updatedAt": 0
-  },
-  {
-   "id": "my7hmft6y0sqvy",
-   "name": "Dextroamphetamine Instant-Release",
-   "deleted": true,
-   "updated": 1798475101765,
-   "dose": "",
-   "release": "ir",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "route": "Oral",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 60
-   },
-   "order": 3,
-   "updatedAt": 0
-  },
-  {
-   "id": "my7kpn2w9hb0cg",
-   "name": "Hydromorphone",
-   "up": 2592000,
-   "peak": 19872000,
-   "fade": 3888000,
-   "route": "Intranasal",
-   "release": "ir",
-   "icon": {
-    "shape": "triangle",
-    "c1": "#FFFFFF",
-    "c2": "#D7263D"
-   },
-   "updated": 1798480261400,
-   "dose": "",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 3888000
-   },
-   "order": 4,
-   "updatedAt": 0
-  },
-  {
-   "id": "my7ipt2pk904l0",
-   "name": "Ibuprofen",
-   "deleted": true,
-   "updated": 1798480163204,
-   "dose": "",
-   "release": "ir",
-   "note": "",
-   "shape": "tablet",
-   "color": "#f4f1ea",
-   "color2": "#4a6fe3",
-   "route": "Oral",
-   "routeOther": "",
-   "t": {
-    "rise": 20,
-    "peak": 80,
-    "fade": 60
-   },
-   "order": 5,
-   "updatedAt": 0
-  }
- ],
- "tombs": [
-  {
-   "id": "m:my7iqnnl4ebodu",
-   "at": 1798485308230
-  }
- ]
+  "app": "dec_med_tracker",
+  "version": 1,
+  "medications": [
+    {
+      "id": "my7iqnnl4ebodu",
+      "name": "Acetamenophen",
+      "up": 8640000,
+      "peak": 51840000,
+      "fade": 8640000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "caplet",
+        "c1": "#FFFFFF",
+        "c2": "#D7263D"
+      },
+      "updated": 1798476949569
+    },
+    {
+      "id": "my7ijifqg4uijp",
+      "name": "Clonazepam",
+      "up": 11232000,
+      "peak": 63072000,
+      "fade": 25920000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "scored",
+        "c1": "#FFA57D",
+        "c2": "#D7263D"
+      },
+      "updated": 1798476616214
+    },
+    {
+      "id": "my7hoob76qrlot",
+      "name": "Dextroamphetamine",
+      "up": 10368000,
+      "peak": 36288000,
+      "fade": 19008000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "scored",
+        "c1": "#F28C28",
+        "c2": "#D7263D"
+      },
+      "updated": 1798476855454
+    },
+    {
+      "id": "my7ko7fk9gc0k7",
+      "name": "Dextroamphetamine",
+      "up": 11232000,
+      "peak": 51840000,
+      "fade": 11232000,
+      "route": "Oral",
+      "release": "",
+      "icon": {
+        "shape": "capsule",
+        "c1": "#F28C28",
+        "c2": "#FFD100"
+      },
+      "updated": 1798480194464
+    },
+    {
+      "id": "my7hmft6y0sqvy",
+      "name": "Dextroamphetamine Instant-Release",
+      "deleted": true,
+      "updated": 1798475101765
+    },
+    {
+      "id": "my7kpn2w9hb0cg",
+      "name": "Hydromorphone",
+      "up": 2592000,
+      "peak": 19872000,
+      "fade": 3888000,
+      "route": "Intranasal",
+      "release": "IR",
+      "icon": {
+        "shape": "triangle",
+        "c1": "#FFFFFF",
+        "c2": "#D7263D"
+      },
+      "updated": 1798480261400
+    },
+    {
+      "id": "my7ipt2pk904l0",
+      "name": "Ibuprofen",
+      "deleted": true,
+      "updated": 1798480163204
+    }
+  ]
 }
