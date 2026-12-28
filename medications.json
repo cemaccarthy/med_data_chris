@@ -69,6 +69,21 @@
       "updated": 1798475101765
     },
     {
+      "id": "my7kpn2w9hb0cg",
+      "name": "Hydromorphone",
+      "up": 2592000,
+      "peak": 19872000,
+      "fade": 3888000,
+      "route": "Intranasal",
+      "release": "IR",
+      "icon": {
+        "shape": "triangle",
+        "c1": "#FFFFFF",
+        "c2": "#D7263D"
+      },
+      "updated": 1798480261400
+    },
+    {
       "id": "my7ipt2pk904l0",
       "name": "Ibuprofen",
       "deleted": true,
