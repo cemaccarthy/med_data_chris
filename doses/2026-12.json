@@ -1,0 +1,25 @@
+{
+  "app": "dec_med_tracker",
+  "version": 1,
+  "month": "2026-12",
+  "doses": [
+    {
+      "id": "my7hmft566td3x",
+      "name": "Dextroamphetamine Instant-Release",
+      "dose": "35",
+      "takenAt": 1798471440000,
+      "up": 3600000,
+      "peak": 18000000,
+      "fade": 7200000,
+      "route": "Oral",
+      "release": "IR",
+      "icon": {
+        "shape": "scored",
+        "c1": "#FEB43F",
+        "c2": "#D7263D"
+      },
+      "note": "",
+      "updated": 1798475073161
+    }
+  ]
+}
