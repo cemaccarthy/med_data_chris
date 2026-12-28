@@ -6,16 +6,16 @@
       "id": "my7hoob76qrlot",
       "name": "Dextroamphetamine",
       "up": 5400000,
-      "peak": 16200000,
-      "fade": 7200000,
+      "peak": 21600000,
+      "fade": 16200000,
       "route": "Oral",
-      "release": "IR",
+      "release": "ER",
       "icon": {
-        "shape": "scored",
+        "shape": "capsule",
         "c1": "#F28C28",
-        "c2": "#D7263D"
+        "c2": "#FFD100"
       },
-      "updated": 1798475177491
+      "updated": 1798476144542
     },
     {
       "id": "my7hmft6y0sqvy",
