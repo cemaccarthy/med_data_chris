@@ -6,20 +6,27 @@
     {
       "id": "my7hmft566td3x",
       "name": "Dextroamphetamine Instant-Release",
-      "dose": "35",
       "takenAt": 1798471440000,
-      "up": 3600000,
-      "peak": 18000000,
+      "deleted": true,
+      "updated": 1798475181154
+    },
+    {
+      "id": "my7hoob7eah0q1",
+      "name": "Dextroamphetamine",
+      "dose": "",
+      "takenAt": 1798471440000,
+      "up": 5400000,
+      "peak": 16200000,
       "fade": 7200000,
       "route": "Oral",
       "release": "IR",
       "icon": {
         "shape": "scored",
-        "c1": "#FEB43F",
+        "c1": "#F28C28",
         "c2": "#D7263D"
       },
       "note": "",
-      "updated": 1798475073161
+      "updated": 1798475177491
     }
   ]
 }
