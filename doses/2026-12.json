@@ -3,7 +3,36 @@
  "version": "3.3",
  "durUnit": "std",
  "month": "2026-12",
- "doses": [],
+ "doses": [
+  {
+   "id": "06c0e473-4e42-481d-ab9e-43fd98e42adc",
+   "takenAt": 1798496743140,
+   "note": "",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "35 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 240,
+     "fade": 150
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798496743140
+  }
+ ],
  "tombs": [
   {
    "id": "d:0ca50cd6-24e9-4887-9de4-aa29748d230a",
