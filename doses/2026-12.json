@@ -160,6 +160,24 @@
       },
       "note": "",
       "updated": 1798480194463
+    },
+    {
+      "id": "my7kpn2vwlrgld",
+      "name": "Hydromorphone",
+      "dose": "2",
+      "takenAt": 1798480261399,
+      "up": 2592000,
+      "peak": 19872000,
+      "fade": 3888000,
+      "route": "Intranasal",
+      "release": "IR",
+      "icon": {
+        "shape": "triangle",
+        "c1": "#FFFFFF",
+        "c2": "#D7263D"
+      },
+      "note": "",
+      "updated": 1798480261399
     }
   ]
 }
