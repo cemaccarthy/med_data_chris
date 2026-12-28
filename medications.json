@@ -1,7 +1,27 @@
 {
  "app": "Kurve",
  "version": "2.1",
- "meds": [],
+ "meds": [
+  {
+   "id": "6aee3b56-cd97-4edd-8d7d-0bc7a17b3a7f",
+   "order": 0,
+   "name": "Dextroamphetamine",
+   "dose": "30 mg",
+   "note": "",
+   "release": "er",
+   "shape": "capsule",
+   "color": "#ffde17",
+   "color2": "#ff9f43",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 130,
+    "peak": 700,
+    "fade": 330
+   },
+   "updatedAt": 1798485476737
+  }
+ ],
  "tombs": [
   {
    "id": "m:my7iqnnl4ebodu",
