@@ -433,6 +433,34 @@
    "dismissed": false,
    "lastPhase": "peak",
    "updatedAt": 1798485020135
+  },
+  {
+   "id": "ae9fdff0-1e1a-4068-a14a-01dff3cdb009",
+   "takenAt": 1798485476737,
+   "note": "",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "30 mg",
+    "release": "er",
+    "shape": "capsule",
+    "color": "#ffde17",
+    "color2": "#ff9f43",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 130,
+     "peak": 700,
+     "fade": 330
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798485476737
   }
  ],
  "tombs": []
