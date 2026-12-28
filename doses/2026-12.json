@@ -1,6 +1,6 @@
 {
  "app": "Kurve",
- "version": "2.1",
+ "version": "2.2",
  "month": "2026-12",
  "doses": [
   {
@@ -181,12 +181,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798486132655
   },
   {
    "id": "my7ipt2ofbxaz6",
@@ -222,12 +222,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798486132655
   },
   {
    "id": "my7iqnnknz0osh",
@@ -263,12 +263,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798486132655
   },
   {
    "id": "my7irq3yj4wxrc",
@@ -304,12 +304,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798486132655
   },
   {
    "id": "my7kn6ql4c72pd",
