@@ -142,6 +142,24 @@
       },
       "note": "",
       "updated": 1798480146909
+    },
+    {
+      "id": "my7ko7fj1onna9",
+      "name": "Dextroamphetamine",
+      "dose": "15",
+      "takenAt": 1798480194463,
+      "up": 11232000,
+      "peak": 51840000,
+      "fade": 11232000,
+      "route": "Oral",
+      "release": "",
+      "icon": {
+        "shape": "capsule",
+        "c1": "#F28C28",
+        "c2": "#FFD100"
+      },
+      "note": "",
+      "updated": 1798480194463
     }
   ]
 }
