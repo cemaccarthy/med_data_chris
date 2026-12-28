@@ -57,16 +57,16 @@
       "id": "my7ipt2pk904l0",
       "name": "Ibuprofen",
       "up": 8640000,
-      "peak": 43200000,
+      "peak": 86400000,
       "fade": 8640000,
       "route": "Oral",
-      "release": "IR",
+      "release": "ER",
       "icon": {
         "shape": "caplet",
         "c1": "#1B4F9C",
         "c2": "#D7263D"
       },
-      "updated": 1798476909937
+      "updated": 1798476999406
     }
   ]
 }
