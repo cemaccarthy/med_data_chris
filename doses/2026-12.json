@@ -106,6 +106,24 @@
       },
       "note": "",
       "updated": 1798476949569
+    },
+    {
+      "id": "my7irq3yj4wxrc",
+      "name": "Ibuprofen",
+      "dose": "400",
+      "takenAt": 1798476999406,
+      "up": 8640000,
+      "peak": 86400000,
+      "fade": 8640000,
+      "route": "Oral",
+      "release": "ER",
+      "icon": {
+        "shape": "caplet",
+        "c1": "#1B4F9C",
+        "c2": "#D7263D"
+      },
+      "note": "",
+      "updated": 1798476999406
     }
   ]
 }
