@@ -31,6 +31,34 @@
    "lastPhase": "off",
    "dismissed": false,
    "updatedAt": 1798496800132
+  },
+  {
+   "id": "42a307f1-77c0-4f2b-bdc4-cd4ef7b98bf9",
+   "takenAt": 1798471440000,
+   "note": "",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "35 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 240,
+     "fade": 150
+    }
+   },
+   "alerted": {
+    "peak": true,
+    "down": true,
+    "off": false
+   },
+   "lastPhase": "down",
+   "dismissed": false,
+   "updatedAt": 1798497214888
   }
  ],
  "tombs": [
