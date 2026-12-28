@@ -345,12 +345,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798488796064
   },
   {
    "id": "my7ko7fj1onna9",
@@ -386,12 +386,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
    "dismissed": false,
-   "lastPhase": "peak",
-   "updatedAt": 1798485020135
+   "lastPhase": "down",
+   "updatedAt": 1798488869507
   },
   {
    "id": "my7kpn2vwlrgld",
