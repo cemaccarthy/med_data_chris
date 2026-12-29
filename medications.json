@@ -7,7 +7,7 @@
    "id": "d360026a-4d84-43d8-b05f-b1ed1414989b",
    "order": 0,
    "name": "Dextroamphetamine",
-   "dose": "35 mg",
+   "dose": "",
    "note": "",
    "release": "ir",
    "shape": "tablet",
@@ -20,7 +20,7 @@
     "peak": 240,
     "fade": 150
    },
-   "updatedAt": 1798497214888
+   "updatedAt": 1798515983105
   },
   {
    "id": "b0997b29-13a1-4f6a-a0dc-f1b3b56f281b",
@@ -64,7 +64,7 @@
    "id": "482b3627-40b9-4f4d-9a10-ba9eca7e60f4",
    "order": 3,
    "name": "Clonazepam",
-   "dose": "1 mg",
+   "dose": "",
    "note": "",
    "release": "",
    "shape": "tablet",
@@ -77,13 +77,13 @@
     "peak": 300,
     "fade": 210
    },
-   "updatedAt": 1798515228137
+   "updatedAt": 1798516000993
   },
   {
    "id": "7d142495-ab49-408c-9c22-64d62599f787",
    "order": 4,
    "name": "Lisdexamfetamine",
-   "dose": "70 mg",
+   "dose": "",
    "note": "",
    "release": "",
    "shape": "capsule",
@@ -96,7 +96,26 @@
     "peak": 300,
     "fade": 240
    },
-   "updatedAt": 1798515942267
+   "updatedAt": 1798515989617
+  },
+  {
+   "id": "9376c3a3-ea62-4302-81c5-bd86f98d34d4",
+   "order": 5,
+   "name": "Pregabalin",
+   "dose": "",
+   "note": "",
+   "release": "",
+   "shape": "capsule",
+   "color": "#e0263a",
+   "color2": "#f4f1ea",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 90,
+    "peak": 420,
+    "fade": 210
+   },
+   "updatedAt": 1798516038607
   }
  ],
  "tombs": [
