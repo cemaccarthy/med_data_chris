@@ -116,6 +116,25 @@
     "fade": 210
    },
    "updatedAt": 1798516038607
+  },
+  {
+   "id": "22e111ab-81a5-4678-85fa-1aa0b45dc660",
+   "order": 6,
+   "name": "Nicotine",
+   "dose": "",
+   "note": "",
+   "release": "",
+   "shape": "bar",
+   "color": "#f4f1ea",
+   "color2": "#9aa0a6",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 15,
+    "peak": 15,
+    "fade": 15
+   },
+   "updatedAt": 1798519379234
   }
  ],
  "tombs": [
