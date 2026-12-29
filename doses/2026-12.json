@@ -61,22 +61,22 @@
    "updatedAt": 1798505348459
   },
   {
-   "id": "4376cefc-6a3c-4f58-9396-867e80e73c22",
-   "takenAt": 1798515101700,
-   "note": "",
+   "id": "4bea2ffb-43f5-40fd-bcf6-2d52da90976c",
+   "takenAt": 1798515171814,
+   "note": "Take on an empty stomach, prior to eating.",
    "med": {
-    "name": "Hydromorphone",
-    "dose": "",
-    "release": "ir",
-    "shape": "shield",
-    "color": "#f4f1ea",
-    "color2": "#f4f1ea",
-    "route": "Intranasal",
+    "name": "Dextroamphetamine",
+    "dose": "30 mg",
+    "release": "er",
+    "shape": "capsule",
+    "color": "#ff9f43",
+    "color2": "#ffde17",
+    "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 30,
-     "peak": 150,
-     "fade": 120
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
     }
    },
    "alerted": {
@@ -86,7 +86,7 @@
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798515101700
+   "updatedAt": 1798515171815
   }
  ],
  "tombs": [
@@ -174,6 +174,11 @@
    "id": "d:212d0698-efeb-4a3d-93ee-3fc30f4565ce",
    "at": 1798497224433,
    "takenAt": 1798425993600
+  },
+  {
+   "id": "d:4376cefc-6a3c-4f58-9396-867e80e73c22",
+   "at": 1798515106283,
+   "takenAt": 1798515101700
   }
  ]
 }
