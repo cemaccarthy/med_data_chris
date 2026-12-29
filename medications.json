@@ -59,6 +59,25 @@
     "fade": 210
    },
    "updatedAt": 1798515171815
+  },
+  {
+   "id": "482b3627-40b9-4f4d-9a10-ba9eca7e60f4",
+   "order": 3,
+   "name": "Clonazepam",
+   "dose": "1 mg",
+   "note": "",
+   "release": "",
+   "shape": "tablet",
+   "color": "#ff9f43",
+   "color2": "#4a6fe3",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 210,
+    "peak": 300,
+    "fade": 210
+   },
+   "updatedAt": 1798515228137
   }
  ],
  "tombs": [
