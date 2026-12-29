@@ -143,6 +143,34 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798543982578
+  },
+  {
+   "id": "c942aab0-397b-4542-beb3-803a91c3e210",
+   "takenAt": 1798544100000,
+   "note": "",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "15 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 240,
+     "fade": 150
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798544260385
   }
  ],
  "tombs": [
