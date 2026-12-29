@@ -110,11 +110,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
-   "lastPhase": "down",
+   "lastPhase": "off",
    "dismissed": false,
-   "updatedAt": 1798543982578
+   "updatedAt": 1798556169327
   },
   {
    "id": "a62cfc5a-c11b-49ef-a7e2-cf151f91c0ce",
@@ -164,13 +164,41 @@
     }
    },
    "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "peak",
+   "dismissed": false,
+   "updatedAt": 1798556169327
+  },
+  {
+   "id": "40f459dc-11c4-4b1d-b3c3-5661d61ec4b8",
+   "takenAt": 1798556175761,
+   "note": "",
+   "med": {
+    "name": "Clonazepam",
+    "dose": "1 mg",
+    "release": "",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 210,
+     "peak": 300,
+     "fade": 210
+    }
+   },
+   "alerted": {
     "peak": false,
     "down": false,
     "off": false
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798544260385
+   "updatedAt": 1798556175762
   }
  ],
  "tombs": [
