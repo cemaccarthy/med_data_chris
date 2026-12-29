@@ -61,12 +61,12 @@
    "updatedAt": 1798505348459
   },
   {
-   "id": "9cc25c5d-7f60-4331-a004-4dfe29fe0426",
-   "takenAt": 1798519379234,
+   "id": "fc26bd54-9b77-41a1-92ca-6268a8511950",
+   "takenAt": 1798519386065,
    "note": "",
    "med": {
     "name": "Nicotine",
-    "dose": "",
+    "dose": "6 mg",
     "release": "",
     "shape": "bar",
     "color": "#f4f1ea",
@@ -86,7 +86,7 @@
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798519379234
+   "updatedAt": 1798519386065
   }
  ],
  "tombs": [
@@ -199,6 +199,11 @@
    "id": "d:320abf13-365e-47d3-9040-9375928f8b61",
    "at": 1798516043593,
    "takenAt": 1798516038607
+  },
+  {
+   "id": "d:9cc25c5d-7f60-4331-a004-4dfe29fe0426",
+   "at": 1798519389545,
+   "takenAt": 1798519379234
   }
  ]
 }
