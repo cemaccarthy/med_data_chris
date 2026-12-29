@@ -59,6 +59,34 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798505348459
+  },
+  {
+   "id": "9cc25c5d-7f60-4331-a004-4dfe29fe0426",
+   "takenAt": 1798519379234,
+   "note": "",
+   "med": {
+    "name": "Nicotine",
+    "dose": "",
+    "release": "",
+    "shape": "bar",
+    "color": "#f4f1ea",
+    "color2": "#9aa0a6",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 15,
+     "peak": 15,
+     "fade": 15
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798519379234
   }
  ],
  "tombs": [
