@@ -78,6 +78,25 @@
     "fade": 210
    },
    "updatedAt": 1798515228137
+  },
+  {
+   "id": "7d142495-ab49-408c-9c22-64d62599f787",
+   "order": 4,
+   "name": "Lisdexamfetamine",
+   "dose": "70 mg",
+   "note": "",
+   "release": "",
+   "shape": "capsule",
+   "color": "#3ecf8e",
+   "color2": "#f4f1ea",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 180,
+    "peak": 300,
+    "fade": 240
+   },
+   "updatedAt": 1798515942267
   }
  ],
  "tombs": [
