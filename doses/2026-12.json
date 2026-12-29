@@ -53,12 +53,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
-   "lastPhase": "peak",
+   "lastPhase": "down",
    "dismissed": false,
-   "updatedAt": 1798505348459
+   "updatedAt": 1798519519779
   },
   {
    "id": "fc26bd54-9b77-41a1-92ca-6268a8511950",
