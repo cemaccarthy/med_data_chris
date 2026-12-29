@@ -80,13 +80,41 @@
     }
    },
    "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "peak",
+   "dismissed": false,
+   "updatedAt": 1798520684060
+  },
+  {
+   "id": "a4235b3c-eae9-4ed2-a3e4-faa79109422b",
+   "takenAt": 1798520978622,
+   "note": "",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "20 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 240,
+     "fade": 150
+    }
+   },
+   "alerted": {
     "peak": false,
     "down": false,
     "off": false
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798519386065
+   "updatedAt": 1798520978623
   }
  ],
  "tombs": [
