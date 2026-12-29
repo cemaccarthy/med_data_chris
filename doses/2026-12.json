@@ -1,6 +1,6 @@
 {
  "app": "Kurve",
- "version": "3.5",
+ "version": "3.7.1",
  "durUnit": "std",
  "month": "2026-12",
  "doses": [
@@ -81,12 +81,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
-    "off": false
+    "down": true,
+    "off": true
    },
-   "lastPhase": "peak",
+   "lastPhase": "off",
    "dismissed": false,
-   "updatedAt": 1798520684060
+   "updatedAt": 1798522662979
   },
   {
    "id": "a4235b3c-eae9-4ed2-a3e4-faa79109422b",
