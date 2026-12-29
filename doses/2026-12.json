@@ -59,6 +59,34 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798505348459
+  },
+  {
+   "id": "320abf13-365e-47d3-9040-9375928f8b61",
+   "takenAt": 1798516038607,
+   "note": "",
+   "med": {
+    "name": "Pregabalin",
+    "dose": "",
+    "release": "",
+    "shape": "capsule",
+    "color": "#e0263a",
+    "color2": "#f4f1ea",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798516038607
   }
  ],
  "tombs": [
