@@ -59,34 +59,6 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798505348459
-  },
-  {
-   "id": "4bea2ffb-43f5-40fd-bcf6-2d52da90976c",
-   "takenAt": 1798515171814,
-   "note": "Take on an empty stomach, prior to eating.",
-   "med": {
-    "name": "Dextroamphetamine",
-    "dose": "30 mg",
-    "release": "er",
-    "shape": "capsule",
-    "color": "#ff9f43",
-    "color2": "#ffde17",
-    "route": "Oral",
-    "routeOther": "",
-    "t": {
-     "rise": 90,
-     "peak": 420,
-     "fade": 210
-    }
-   },
-   "alerted": {
-    "peak": false,
-    "down": false,
-    "off": false
-   },
-   "lastPhase": "up",
-   "dismissed": false,
-   "updatedAt": 1798515171815
   }
  ],
  "tombs": [
@@ -179,6 +151,16 @@
    "id": "d:4376cefc-6a3c-4f58-9396-867e80e73c22",
    "at": 1798515106283,
    "takenAt": 1798515101700
+  },
+  {
+   "id": "d:4bea2ffb-43f5-40fd-bcf6-2d52da90976c",
+   "at": 1798515176368,
+   "takenAt": 1798515171814
+  },
+  {
+   "id": "d:cae90a80-ef07-4f85-80b1-b8d306f948e2",
+   "at": 1798515233585,
+   "takenAt": 1798515228137
   }
  ]
 }
