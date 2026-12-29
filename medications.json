@@ -124,7 +124,7 @@
    "dose": "",
    "note": "",
    "release": "",
-   "shape": "bar",
+   "shape": "pouch",
    "color": "#f4f1ea",
    "color2": "#9aa0a6",
    "route": "Oral",
@@ -134,7 +134,8 @@
     "peak": 15,
     "fade": 15
    },
-   "updatedAt": 1798519379234
+   "updatedAt": 1798524453995,
+   "unit": "mg"
   }
  ],
  "tombs": [
