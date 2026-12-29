@@ -108,13 +108,13 @@
     }
    },
    "alerted": {
-    "peak": false,
-    "down": false,
+    "peak": true,
+    "down": true,
     "off": false
    },
-   "lastPhase": "up",
+   "lastPhase": "down",
    "dismissed": false,
-   "updatedAt": 1798520978623
+   "updatedAt": 1798543982578
   },
   {
    "id": "a62cfc5a-c11b-49ef-a7e2-cf151f91c0ce",
@@ -136,13 +136,13 @@
     }
    },
    "alerted": {
-    "peak": false,
+    "peak": true,
     "down": false,
     "off": false
    },
-   "lastPhase": "up",
+   "lastPhase": "peak",
    "dismissed": false,
-   "updatedAt": 1798524688415
+   "updatedAt": 1798543982578
   }
  ],
  "tombs": [
