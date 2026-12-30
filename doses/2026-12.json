@@ -311,6 +311,34 @@
    "lastPhase": "up",
    "dismissed": false,
    "updatedAt": 1798630459880
+  },
+  {
+   "id": "f4a4132b-73ee-4f91-9ca9-b01d74848ba5",
+   "takenAt": 1798663560000,
+   "note": "Take on an empty stomach, prior to eating.",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "75 mg",
+    "release": "er",
+    "shape": "capsule",
+    "color": "#ff9f43",
+    "color2": "#ffde17",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798664693516
   }
  ],
  "tombs": [
