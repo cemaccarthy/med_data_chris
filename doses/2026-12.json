@@ -193,12 +193,12 @@
    },
    "alerted": {
     "peak": true,
-    "down": false,
+    "down": true,
     "off": false
    },
-   "lastPhase": "peak",
+   "lastPhase": "down",
    "dismissed": false,
-   "updatedAt": 1798577249409
+   "updatedAt": 1798597729064
   },
   {
    "id": "2c30428b-4212-4cb0-93e8-a4956366ca55",
@@ -220,13 +220,41 @@
     }
    },
    "alerted": {
+    "peak": true,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "peak",
+   "dismissed": false,
+   "updatedAt": 1798597729064
+  },
+  {
+   "id": "51796d46-71ef-4b6e-bc63-ea805324756f",
+   "takenAt": 1798597757438,
+   "note": "",
+   "med": {
+    "name": "Hydromorphone",
+    "dose": "2 mg",
+    "release": "ir",
+    "shape": "shield",
+    "color": "#f4f1ea",
+    "color2": "#f4f1ea",
+    "route": "Intranasal",
+    "routeOther": "",
+    "t": {
+     "rise": 30,
+     "peak": 150,
+     "fade": 120
+    }
+   },
+   "alerted": {
     "peak": false,
     "down": false,
     "off": false
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798577989673
+   "updatedAt": 1798597757438
   }
  ],
  "tombs": [
