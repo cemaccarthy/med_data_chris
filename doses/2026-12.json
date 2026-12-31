@@ -367,6 +367,34 @@
    "lastPhase": "up",
    "dismissed": false,
    "updatedAt": 1798701762239
+  },
+  {
+   "id": "713f4a72-f164-47d4-8c91-33dabcaa816f",
+   "takenAt": 1798757662927,
+   "note": "",
+   "med": {
+    "name": "Hydromorphone",
+    "dose": "1.5 mg",
+    "release": "ir",
+    "shape": "shield",
+    "color": "#f4f1ea",
+    "color2": "#f4f1ea",
+    "route": "Intranasal",
+    "routeOther": "",
+    "t": {
+     "rise": 30,
+     "peak": 150,
+     "fade": 120
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798757662928
   }
  ],
  "tombs": [
