@@ -332,13 +332,13 @@
     }
    },
    "alerted": {
-    "peak": false,
+    "peak": true,
     "down": false,
     "off": false
    },
-   "lastPhase": "up",
+   "lastPhase": "peak",
    "dismissed": false,
-   "updatedAt": 1798664693516
+   "updatedAt": 1798669312284
   }
  ],
  "tombs": [
