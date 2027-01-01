@@ -390,11 +390,11 @@
    "alerted": {
     "peak": true,
     "down": true,
-    "off": false
+    "off": true
    },
-   "lastPhase": "down",
+   "lastPhase": "off",
    "dismissed": false,
-   "updatedAt": 1798770173460
+   "updatedAt": 1798781467617
   }
  ],
  "tombs": [
