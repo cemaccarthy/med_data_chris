@@ -1,0 +1,37 @@
+{
+ "app": "Kurve",
+ "version": "3.7.1",
+ "durUnit": "std",
+ "month": "2027-01",
+ "doses": [
+  {
+   "id": "9ae7eeb9-1c6f-45ee-928f-9f7db5aaf3b0",
+   "takenAt": 1798824189210,
+   "note": "Take on an empty stomach, prior to eating.",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "45 mg",
+    "release": "er",
+    "shape": "capsule",
+    "color": "#ff9f43",
+    "color2": "#ffde17",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798824189210
+  }
+ ],
+ "tombs": []
+}
