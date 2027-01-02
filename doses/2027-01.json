@@ -59,6 +59,34 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798861191174
+  },
+  {
+   "id": "76ae3804-93d4-4275-a3fe-f0f5758d89ba",
+   "takenAt": 1798863172570,
+   "note": "",
+   "med": {
+    "name": "Hydromorphone",
+    "dose": "4 mg",
+    "release": "ir",
+    "shape": "shield",
+    "color": "#f4f1ea",
+    "color2": "#f4f1ea",
+    "route": "Intranasal",
+    "routeOther": "",
+    "t": {
+     "rise": 30,
+     "peak": 150,
+     "fade": 120
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798863172570
   }
  ],
  "tombs": []
